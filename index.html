@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food AI – Organophosphate Detection</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Food AI</h1>
+        <h3>Organophosphate Detection</h3>
+        <input type="file" id="imgInput" accept="image/*"><br><br>
+        <img id="preview" width="200"><br><br>
+        <button onclick="analyze()">Analyze Image</button>
+        <h2 id="status"></h2>
+        <canvas id="chart" width="300"></canvas>
+        <div id="report"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
